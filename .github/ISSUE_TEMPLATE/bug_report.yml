@@ -1,0 +1,47 @@
+name: Something does not work
+description: Report a problem with EMAYL
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. **This page is public: anyone on the internet can read what you write here.**
+
+        - **Never paste** passwords, sign-in codes, real email text, real email addresses or screenshots of your mail.
+        - **A security problem?** Please do not post it here. Open the repository's **Security** tab and choose **Report a vulnerability**.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Which system?
+      options:
+        - Windows
+        - Linux
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown on the program's Settings screen.
+      placeholder: "0.3.0"
+  - type: textarea
+    id: report
+    attributes:
+      label: Support report (optional)
+      description: In the program, open Settings and press "Copy report for support", then paste it here. It contains no passwords or message text. Please look it over before posting.
+      render: text
+  - type: checkboxes
+    id: no-private-data
+    attributes:
+      label: Before you send
+      options:
+        - label: I have not included passwords, real email text or other private information.
+          required: true
