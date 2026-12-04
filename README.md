@@ -75,16 +75,6 @@ Get the latest version from the [**Releases**](../../releases) page.
 | Gmail | the **Sign in** button where a build has it; otherwise an app password (Google decides whether it keeps accepting them, and has already switched off ordinary passwords) |
 | Outlook.com, Hotmail, Live | only the **Sign in** button: Microsoft stopped accepting passwords for these in September 2024, so a build without the button cannot add them |
 
-Which of these a given release has is written on its release page.
-
-**What is kept where.** Your mail is a copy of what is on the server and can be downloaded again at any time.
-Your saved replies, filter rules and unsent drafts exist only on this computer, in EMAYL's data folder (below):
-include it in your backups if you want to keep them.
-
-If EMAYL will not start, look for `problems.log` in its data folder (on Windows normally
-`C:\Users\<you>\AppData\Roaming\emayl\EMAYL\data`). **Settings → Copy report for support** creates a
-short report you can paste into an issue.
-
 ## Not there yet
 
 Plain-text writing only (no rich text), no signatures, no scheduled sending or snooze, no calendar or
@@ -98,10 +88,6 @@ You need Rust 1.97 or newer ([rustup](https://rustup.rs)).
 cargo run -p mailgui --release     # start the program
 cargo test --workspace             # run the tests
 ```
-
-The code is split into `crates/mailcore` (the mail engine), `crates/mailgui` (the window),
-`crates/mailcli` (a small test tool) and `crates/taskbar` (the Windows taskbar count).
-Maintainers: [`MAINTAINING.md`](MAINTAINING.md). Reporting a security problem: [`SECURITY.md`](SECURITY.md).
 
 ## License
 
