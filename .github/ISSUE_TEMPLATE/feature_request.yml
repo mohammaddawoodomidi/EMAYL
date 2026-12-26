@@ -1,0 +1,14 @@
+name: An idea
+description: Suggest something EMAYL could do
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Please do not include real email text, addresses or passwords.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and why?
+    validations:
+      required: true
