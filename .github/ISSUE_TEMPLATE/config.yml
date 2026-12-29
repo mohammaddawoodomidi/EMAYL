@@ -1,0 +1,2 @@
+# Only the forms in this folder are offered when someone opens an issue.
+blank_issues_enabled: false
