@@ -1,0 +1,25 @@
+EMAYL
+Copyright (C) 2026 MDO and Claude
+
+Developers and contributors: MDO; Claude (an AI model made by Anthropic), who wrote code,
+tests and documents for this program at MDO's direction.
+
+EMAYL is free software under the GNU General Public License, version 3 only (see LICENSE).
+In short, and without replacing the licence text:
+
+  * You may use, study, change and share it.
+  * If you share a copy, changed or not, you must give the same rights to the people who
+    receive it, include the complete source code, and keep this NOTICE, the LICENSE file and
+    the copyright notices in the source files (every .rs file starts with one).
+  * You may not relicense it, remove the notices, or present it or any part of it as your own work.
+  * There is no warranty.
+
+The name "EMAYL" and its icon are not licensed for use as the name of other programs. A changed
+copy that is shared must carry another name and must say that it is a changed version.
+
+Third-party software
+--------------------
+vendor/iced_tiny_skia is a patched copy of a library by the iced contributors
+(MIT licence; see vendor/iced_tiny_skia/LICENSE and vendor/iced_tiny_skia/EMAYL-PATCH.md).
+It keeps its own licence and copyright. All other libraries are listed, with their licence texts,
+in THIRD-PARTY-LICENSES.txt.
